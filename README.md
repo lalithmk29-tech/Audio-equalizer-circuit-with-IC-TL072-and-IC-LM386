@@ -27,7 +27,7 @@ To design, assemble, and test a multi-band analog audio equalizer capable of sel
 ### Resistors (1/4W, ±5% Carbon Film)
 | Value | Quantity | Function |
 | :--- | :---: | :--- |
-| **10kΩ** | 4 | Virtual ground voltage divider ($V_{CC}/2$) and TL072 biasing/feedback |
+| **10kΩ** | 4 | Virtual ground voltage divider VCC and TL072 biasing/feedback |
 | **1kΩ – 2.2kΩ** | 2 | Series limiting resistors in the RC tone-control network |
 | **10Ω** | 1 | Output Zobel network (paired with 47nF capacitor to prevent oscillation) |
 
@@ -52,7 +52,7 @@ To design, assemble, and test a multi-band analog audio equalizer capable of sel
 
 ## 3. Circuit Architecture & Working Principle
 
-[Circuit Schematic](circuit_diagram.jpeg)
+[Circuit Schematic](circuit_diagram.png)
 
 The circuit operates in three distinct stages:
 
